@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name — Designer &amp; Developer</title>
+<meta name="description" content="Portfolio of [Your Name], designer and front-end developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></link>
+</head>
+<body>
+
+<svg class="grain" aria-hidden="true" width="100%" height="100%">
+  <filter id="grainFilter"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  <rect width="100%" height="100%" filter="url(#grainFilter)"/>
+</svg>
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="blob blob--a" aria-hidden="true"></div>
+  <div class="blob blob--b" aria-hidden="true"></div>
+
+  <header class="wrap nav in">
+    <a class="logo" href="#top">YOUR NAME<span>.</span></a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#interests">Interests</a></li>
+        <li><button class="theme" type="button" id="themeToggle" aria-label="Switch colour theme">Light mode</button></li>
+        <li><a class="btn btn--accent" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <id="top" class="wrap hero__inner">
+    <h1 id="hero-text">
+      Hi, Im taiane
+    </h1>
+    <div class="hero__row">
+      <div class="hero__copy in d5">
+        <p>Hi, I'm [Your Name], a designer who ships production code. Research, UI, motion and front-end in one pair of hands, so nothing gets lost between the mockup and the browser.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent" href="#projects">See the work</a>
+          <a class="btn btn--ghost" href="#resume">Resume</a>
+        </div>
+      </div>
+      <div class="portrait in d5">
+        <img class="ph"src="tai2.jpeg" alt="Portrait of [Your Name]"> 
+        <!--<<div class="badge" aria-hidden="true">
+          svg viewBox="0 0 120 120" width="116" height="116">
+            <defs><path id="badgeCircle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+            <text font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" letter-spacing="2" fill="#0B0B0F"><textPath href="#badgeCircle">OPEN FOR WORK • OPEN FOR WORK • </textPath></text>
+          </svg>-->
+        </div>
+      </div>
+    </div>
+
+
+    <!--<h1>
+      <span class="in d2 glitch" data-text="I design it.">I design it.</span>
+      <span class="in d3 glitch g2 l2" data-text="I build it.">I build it.</span>
+      <span class="in d4 l3">I ship it.</span>
+    </h1>-->
+
+    
+  </section>
+</div>
+
+<!-- TICKER -->
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker">
+    <div class="ticker__track" id="tickerTrack">
+      <div>
+        <span>I design it</span><span>I build it</span><span>I ship it</span><span>Prototyping</span><span>Design systems</span><span>Accessibility</span><span>Motion</span><span>Creative code</span><span>Photography</span><span>Typography</span>
+      </div>
+      <div>
+        <span>UI design</span><span>Front-end</span><span>Brand identity</span><span>Prototyping</span><span>Design systems</span><span>Accessibility</span><span>Motion</span><span>Creative code</span><span>Photography</span><span>Typography</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="wrap">
+    <div class="about reveal">
+      <div class="about__title">
+        <p class="eyebrow" style="color:var(--accent-text)">01 / About</p>
+        <h2 class="h2">Half designer.<br>Half engineer.<br>All in.</h2>
+      </div>
+      <div class="about__text">
+        <p>I'm a [Your Title] with [X] years of experience designing and building products for the web. Replace this with your story: how you started, what you care about, and the problems you like to solve.</p>
+        <p>I move between Figma and the code editor all day. I like design systems, accessible interfaces and prototypes good enough to put in front of real people. Say what you are looking for next.</p>
+      </div>
+    </div>
+    <div class="facts reveal">
+      <div class="fact" style="--c:var(--accent)"><small>Based in</small><b>[City, Country]</b></div>
+      <div class="fact" style="--c:var(--accent2)"><small>Currently</small><b>[Role] at [Company]</b></div>
+      <div class="fact" style="--c:var(--violet)"><small>Open to</small><b>[Freelance / full-time]</b></div>
+      <div class="fact" style="--c:var(--orange)"><small>Languages</small><b>[English, ...]</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section band">
+  <div class="wrap">
+    <div class="head reveal">
+      <div>
+        <p class="eyebrow" style="color:var(--accent2-text)">02 / Projects</p>
+        <h2 class="h2">Selected work</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects" style="flex-direction:row;flex-wrap:wrap;gap:10px">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="design" aria-pressed="false">Design</button>
+        <button type="button" data-filter="dev" aria-pressed="false">Dev</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <article class="card reveal" data-cat="design" style="--c:#C6FF3D">
+        <div class="ph">Project 01 cover</div>
+        <div class="card__meta"><span>Brand · Web design</span><span>01</span></div>
+        <h3>[Project name]</h3>
+        <p>One or two lines on the problem, your role and the result. Keep it specific.</p>
+        <a href="#">View case study →</a>
+      </article>
+      <article class="card reveal" data-cat="dev" style="--c:#FF3D81">
+        <div class="ph">Project 02 cover</div>
+        <div class="card__meta"><span>Web app · Front-end</span><span>02</span></div>
+        <h3>[Project name]</h3>
+        <p>What you built, the stack you used (e.g. [Framework], [Language]) and what it enabled.</p>
+        <a href="#">View on GitHub →</a>
+      </article>
+      <article class="card reveal" data-cat="design" style="--c:#8B6CFF">
+        <div class="ph">Project 03 cover</div>
+        <div class="card__meta"><span>Product design · Mobile</span><span>03</span></div>
+        <h3>[Project name]</h3>
+        <p>A product you designed end to end: research, flows, UI and handoff.</p>
+        <a href="#">View case study →</a>
+      </article>
+      <article class="card reveal" data-cat="dev" style="--c:#FF8A3D">
+        <div class="ph">Project 04 cover</div>
+        <div class="card__meta"><span>Open source · Tooling</span><span>04</span></div>
+        <h3>[Project name]</h3>
+        <p>A library, plugin or side project. Say who uses it and why it exists.</p>
+        <a href="#">View on GitHub →</a>
+      </article>
+      <article class="card reveal" data-cat="design dev" style="--c:#3DDCFF">
+        <div class="ph">Project 05 cover</div>
+        <div class="card__meta"><span>Design system · Front-end</span><span>05</span></div>
+        <h3>[Project name]</h3>
+        <p>Where design and code met: tokens in Figma, components in production.</p>
+        <a href="#">View case study →</a>
+      </article>
+      <article class="card reveal" data-cat="design" style="--c:#FFE03D">
+        <div class="ph">Project 06 cover</div>
+        <div class="card__meta"><span>Identity · Print</span><span>06</span></div>
+        <h3>[Project name]</h3>
+        <p>A visual identity, poster series or editorial piece you are proud of.</p>
+        <a href="#">View case study →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="section">
+  <div class="wrap">
+    <div class="head reveal">
+      <div>
+        <p class="eyebrow" style="color:var(--violet-text)">03 / Resume</p>
+        <h2 class="h2">Experience</h2>
+      </div>
+      <a class="btn btn--pink" href="resume.pdf" download>Download PDF</a>
+    </div>
+
+    <div class="resume">
+      <div class="jobs reveal">
+        <div class="job">
+          <time>20XX — Present</time>
+          <div><h3>[Job title]</h3><strong>[Company]</strong><p>Two lines on what you owned and what changed because of it. Lead with outcomes, not duties.</p></div>
+        </div>
+        <div class="job">
+          <time>20XX — 20XX</time>
+          <div><h3>[Job title]</h3><strong>[Company]</strong><p>Summarise the scope of the role and one or two things you shipped.</p></div>
+        </div>
+        <div class="job">
+          <time>20XX — 20XX</time>
+          <div><h3>[Job title]</h3><strong>[Company]</strong><p>An earlier role, internship or freelance period that shows your range.</p></div>
+        </div>
+      </div>
+
+      <aside class="side reveal">
+        <section>
+          <h3 style="color:var(--accent-text)">Education</h3>
+          <div><p style="font-weight:600;font-size:18px;color:var(--ink)">[Degree or programme]</p><p style="font-size:15px">[University] · 20XX — 20XX</p></div>
+        </section>
+        <section>
+          <h3 style="color:var(--accent2-text)">Design skills</h3>
+          <ul class="chips" style="--c:var(--accent2)"><li>UI design</li><li>UX research</li><li>Prototyping</li><li>Design systems</li><li>Motion</li></ul>
+        </section>
+        <section>
+          <h3 style="color:var(--violet-text)">Development skills</h3>
+          <ul class="chips" style="--c:var(--violet)"><li>HTML &amp; CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Accessibility</li></ul>
+        </section>
+        <section>
+          <h3 style="color:var(--orange-text)">Tools</h3>
+          <p>Figma, [Tool], [Tool], Git, VS Code</p>
+        </section>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interests" class="section band">
+  <div class="wrap">
+    <div class="interests__top reveal">
+      <div>
+        <p class="eyebrow" style="color:var(--orange-text)">04 / Interests</p>
+        <h2 class="h2">Off the clock</h2>
+        <p>Photography is how I practise looking closely, which turns out to be most of design. Add a sentence about what you shoot, where, and why.</p>
+      </div>
+      <ul class="tags">
+        <li style="--c:var(--accent)">Photography</li>
+        <li style="--c:var(--accent2)">Analog film</li>
+        <li style="--c:var(--violet)">Typography</li>
+        <li style="--c:var(--orange)">[Interest]</li>
+        <li style="--c:var(--cyan)">[Interest]</li>
+      </ul>
+    </div>
+
+    <!-- Replace each .ph with: <img src="photo-01.jpg" alt="Describe the photo"> inside the .ph div -->
+    <div class="gallery reveal">
+      <div>
+        <div class="ph" style="--c:#C6FF3D;aspect-ratio:4/5">Photo 01</div>
+        <div class="ph" style="--c:#8B6CFF;aspect-ratio:1/1">Photo 02</div>
+      </div>
+      <div>
+        <div class="ph" style="--c:#FF3D81;aspect-ratio:1/1">Photo 03</div>
+        <div class="ph" style="--c:#3DDCFF;aspect-ratio:4/5">Photo 04</div>
+      </div>
+      <div>
+        <div class="ph" style="--c:#FF8A3D;aspect-ratio:3/4">Photo 05</div>
+        <div class="ph" style="--c:#FFE03D;aspect-ratio:1/1">Photo 06</div>
+      </div>
+    </div>
+    <p class="caption">Swap the coloured frames for your own photos. Add a place and year as a caption if you like.</p>
+  </div>
+</section>
+</main>
+
+<!-- CONTACT -->
+<footer id="contact" class="contact">
+  <div class="wrap contact__inner">
+    <div class="contact__cta reveal">
+      <p class="eyebrow" style="font-weight:500">05 / Contact</p>
+      <h2>Let's make something loud.</h2>
+      <a class="btn" href="mailto:hello@example.com">hello@[yourdomain].com</a>
+    </div>
+    <div class="contact__foot">
+      <p>© 20XX [Your Name]. Designed and built by me.</p>
+      <ul>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">Dribbble</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ----- Theme toggle (remembers choice, defaults to system preference) ----- */
+  var toggle = document.getElementById('themeToggle');
+  function applyTheme(t) {
+    root.setAttribute('data-theme', t);
+    toggle.textContent = t === 'dark' ? 'Light mode' : 'Dark mode';
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  applyTheme(saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+  toggle.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  /* ----- Project filter ----- */
+  var buttons = document.querySelectorAll('.filters button');
+  var cards = document.querySelectorAll('.card');
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = btn.getAttribute('data-filter');
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      cards.forEach(function (c) {
+        var show = f === 'all' || c.getAttribute('data-cat').split(' ').indexOf(f) !== -1;
+        c.hidden = !show;
+      });
+    });
+  });
+
+  /* ----- Scroll reveal ----- */
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  /* ----- Custom cursor (mouse devices only) ----- */
+  var fine = window.matchMedia('(pointer: fine)').matches;
+  if (fine && !reduce) {
+    var ring = document.querySelector('.cursor');
+    var dot = document.querySelector('.cursor-dot');
+    root.classList.add('use-cursor');
+    document.addEventListener('mousemove', function (e) {
+      document.body.classList.add('has-cursor');
+      var t = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+      ring.style.transform = t;
+      dot.style.transform = t;
+      ring.classList.toggle('is-hover', !!(e.target.closest && e.target.closest('a,button')));
+    });
+    document.addEventListener('mouseleave', function () { document.body.classList.remove('has-cursor'); });
+  }
+})();
+</script>
+</body>
+</html>
