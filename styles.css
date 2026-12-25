@@ -112,7 +112,7 @@ h1 .l3{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accen
 .glitch.g2::before,.glitch.g2::after{animation-delay:-2.4s}
 .glitch:hover::before,.glitch:hover::after{animation-duration:.6s}
 
-/* Placeholder frames (replace with <img>) */
+/* Placeholder frames (replace with <img>) 
 .ph{
     display:flex;
     align-items:center;
@@ -123,13 +123,29 @@ h1 .l3{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accen
     var(--mono);
     background:var(--c,var(--accent));
     overflow:hidden
-}
+}*/
 .ph img{width:100%;height:100%;object-fit:cover}
 
 /* ---------- Ticker ---------- */
-.ticker-wrap{overflow:hidden;padding:28px 0}
-.ticker{overflow:hidden;background:var(--accent);color:var(--on-accent);border-block:2px solid var(--ink);transform:rotate(-1.5deg);margin:0 -24px}
-.ticker__track{display:flex;width:max-content;animation:marquee 40s linear infinite;padding:18px 0}
+.ticker-wrap{
+    overflow:hidden;
+    padding:28px 0;
+    margin-top: -40px;
+}
+.ticker{
+    overflow:hidden;
+    background:var(--accent2);
+    color:var(--on-accent);
+    border-block:2px solid var(--ink);
+    transform:rotate(-1.5deg);
+    margin:0 -24px}
+.ticker__track{
+    display:flex;
+    width:max-content;
+    margin-top: -10px;
+    margin-bottom: -10px;
+    animation:marquee 40s linear infinite;
+    padding:18px 0}
 .ticker__track div{display:flex;flex:none;white-space:nowrap}
 .ticker__track span{font:700 30px var(--display);text-transform:uppercase;letter-spacing:-.01em;padding:0 22px}
 .ticker__track span::after{content:"/";padding-left:44px}
@@ -205,8 +221,7 @@ h1 .l3{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accen
 /* ---------- Grain + cursor ---------- */
 .grain{position:fixed;top:-10%;left:-10%;width:120%;height:120%;pointer-events:none;z-index:90;opacity:.07;animation:grain .9s steps(1) infinite}
 .cursor,.cursor-dot{position:fixed;left:0;top:0;pointer-events:none;z-index:100;mix-blend-mode:difference;border-radius:50%;opacity:0;transition:opacity .2s}
-.cursor{width:36px;height:36px;margin:-18px 0 0 -18px;border:2px solid #fff;transition:transform .14s ease-out,opacity .2s}
-.cursor-dot{width:8px;height:8px;margin:-4px 0 0 -4px;background:#fff}
+.cursor-dot{width:10px;height:10px;margin:-4px 0 0 -4px;background:#fff}
 .has-cursor .cursor,.has-cursor .cursor-dot{opacity:1}
 .cursor.is-hover{scale:1.9}
 @media (pointer:fine){.use-cursor, .use-cursor *{cursor:none !important}}
