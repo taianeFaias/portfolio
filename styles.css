@@ -172,7 +172,37 @@ h1 .l3{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accen
 .card{display:flex;flex-direction:column;gap:16px;padding:16px;background:var(--surface);border:2px solid var(--line);color:var(--c);min-width:0;transition:transform .25s ease,box-shadow .25s ease}
 .card:hover{transform:translate(-8px,-8px);box-shadow:10px 10px 0 currentColor}
 .card[hidden]{display:none}
-.card .ph{aspect-ratio:4/3}
+.card .ph_1{
+    aspect-ratio:4/3;
+    background-image: url(assets/Paws-cover.png);
+    background-size: cover;
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+}
+
+.card .ph_2{
+    aspect-ratio:4/3;
+    background-image: url(assets/Saturn-cover.png);
+    background-size: cover;
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+}
+
+.card .ph_3{
+    aspect-ratio:4/3;
+    background-image: url(assets/Paws-cover.png);
+    background-size: cover;
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+}
+
+.card .ph_4{
+    aspect-ratio:4/3;
+    background-image: url(assets/Paws-cover.png);
+    background-size: cover;
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+}
 .card__meta{display:flex;justify-content:space-between;gap:12px;font:12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .card h3{margin:0;font:700 28px var(--display);letter-spacing:-.02em;color:var(--ink)}
 .card p{margin:0;font-size:15px;line-height:1.6;color:var(--muted)}
